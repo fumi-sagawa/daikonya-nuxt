@@ -9,7 +9,7 @@ main
     figure.main: img(src="../assets/images/top_main_mobile.jpg", alt="")
     figure.grad: img(src="../assets/images/top_main_mobile_grad.png", alt="")
   .about
-    .offday: div.inner <span class="title">今月の店休日</span><br>11/1(日), 11/3(火), 11/8(日), 11/15(日), 11/23(月), 11/29(日)
+    .offday: div.inner <span class="title">今月の店休日</span><br>12/6(日), 12/7(月), 12/13(日), 12/20(日), 12/27(日), 12/31(木), 1/1(金)<br>1/2(土)・1/3(日)は営業します
 
     figure.noren: img(src="../assets/images/noren.jpg", alt="")
     figure.tennai: img(src="../assets/images/tennai.jpg", alt="")
@@ -284,7 +284,7 @@ main {
   }
 
   .about .offday {
-    margin-top: -128px;
+    margin-top: -180px;
     grid-area: 1/1/2/5;
     align-content: start;
     display: grid;
