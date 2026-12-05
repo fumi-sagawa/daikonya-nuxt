@@ -14,7 +14,7 @@
         td 日曜日、他
       tr
         th 今月の店休日
-        td 12/6(日), 12/7(月), 12/13(日), 12/20(日), 12/27(日), 12/31(木), 1/1(金)<br>1/2(土)・1/3(日)は営業します
+        td 12/6(日), 12/7(月), 12/13(日), 12/20(日), 12/27(日), 12/31(木), 1/1(金)<span class="open-note">1/2(土)、1/3(日)は営業します</span>
  
     a(href="https://goo.gl/maps/Y9NQDPB925fYudQs6" target="_blank" rel="noopener") Googleマップで開く
   iframe(title="だいこん家への地図" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3184.1017793851443!2d140.88935581577766!3d37.05505767989686!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x602110f9935ca771%3A0xd0a9fa3f27cf23e3!2z44Gg44GE44GT44KT5a62!5e0!3m2!1sja!2sjp!4v1605590438247!5m2!1sja!2sjp" width="100%" height="100%" frameborder="0" style="border:0;" allowfullscreen="" aria-hidden="false" tabindex="0")
@@ -48,6 +48,12 @@
 .access .text_box table td {
   padding-right: 50px;
   max-width: 360px;
+}
+.access .text_box table td .open-note {
+  display: block;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #ccc2b2;
 }
 .access .text_box table td,
 .access .text_box table th {
@@ -116,6 +122,10 @@
   }
   .access .text_box table td {
     width: 75vw;
+  }
+  .access .text_box table td .open-note {
+    margin-top: 8px;
+    padding-top: 8px;
   }
   .access .text_box a {
     width: 100%;

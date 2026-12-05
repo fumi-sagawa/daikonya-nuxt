@@ -9,7 +9,7 @@ main
     figure.main: img(src="../assets/images/top_main_mobile.jpg", alt="")
     figure.grad: img(src="../assets/images/top_main_mobile_grad.png", alt="")
   .about
-    .offday: div.inner <span class="title">今月の店休日</span><br>12/6(日), 12/7(月), 12/13(日), 12/20(日), 12/27(日), 12/31(木), 1/1(金)<br>1/2(土)・1/3(日)は営業します
+    .offday: div.inner <span class="title">今月の店休日</span><br>12/6(日), 12/7(月), 12/13(日), 12/20(日), 12/27(日), 12/31(木), 1/1(金)<span class="open-note">1/2(土)、1/3(日)は営業します</span>
 
     figure.noren: img(src="../assets/images/noren.jpg", alt="")
     figure.tennai: img(src="../assets/images/tennai.jpg", alt="")
@@ -216,6 +216,12 @@ main {
     margin-bottom: 8px;
   }
 }
+.offday .inner .open-note {
+  display: block;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(22, 22, 22, 0.3);
+}
 
 .about .noren img {
   object-fit: cover;
@@ -298,6 +304,10 @@ main {
     .title {
       font-size: 16px;
     }
+  }
+  .offday .inner .open-note {
+    margin-top: 8px;
+    padding-top: 8px;
   }
 }
 
